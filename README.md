@@ -2,7 +2,9 @@
 
 Tele Guard (project name `TeleGroupBot`) is a Laravel application that automates and moderates Telegram groups, for community managers, agencies, and developers who run groups or want to offer group automation as a service.
 
-## Overview
+[![Stars](https://img.shields.io/github/stars/morpheusadam/TeleGuard?style=flat-square)](https://github.com/morpheusadam/TeleGuard/stargazers) ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/TeleGuard?style=flat-square)](https://github.com/morpheusadam/TeleGuard/commits) ![Laravel](https://img.shields.io/badge/Laravel-8-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-7.3%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+
+## Why Tele Guard
 
 The bot handles the routine work of running a Telegram community: filtering spam, censoring keywords, managing service messages, restricting new members, scheduling announcements, and reporting on member activity.
 
@@ -29,7 +31,7 @@ Alongside moderation it includes the pieces needed to run the bot as a product: 
 - Node.js and npm for frontend assets
 - A Telegram bot token from [@BotFather](https://t.me/BotFather)
 
-## Installation
+## Quick start
 
 ```bash
 # 1. Clone the repository
