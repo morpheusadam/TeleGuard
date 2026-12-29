@@ -95,11 +95,11 @@ Fork the repository and submit a pull request, or open an [issue](https://github
 
 ## License
 
-MIT. See the `LICENSE` file for details, or add one if it is missing.
+MIT. See [`LICENSE`](LICENSE) for details.
 
 ## Author
 
-Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [sam.zeonic.me](https://sam.zeonic.me) · morpheusadam95@gmail.com
+Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [bineret.com](https://bineret.com) · morpheusadam95@gmail.com
 
 <!-- jala:footer:start -->
 ---
